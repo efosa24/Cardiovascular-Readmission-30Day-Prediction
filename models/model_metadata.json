@@ -1,0 +1,47 @@
+{
+  "target": "Readmission_30Days",
+  "best_model": "Extra Trees",
+  "numeric_features": [
+    "Age",
+    "Length_of_Stay",
+    "Previous_Admissions",
+    "Pulse",
+    "Temperature",
+    "Heart_Rate",
+    "Systolic_BP",
+    "Diastolic_BP",
+    "Respiratory_Rate",
+    "BUN",
+    "Creatinine",
+    "Sodium",
+    "Hemoglobin",
+    "NT_proBNP",
+    "Ejection_Fraction",
+    "Age_Risk_70Plus",
+    "Age_Risk_80Plus",
+    "Long_Stay_Risk",
+    "Prior_Admission_Flag",
+    "High_Prior_Admission_Risk",
+    "Vital_Instability",
+    "High_BUN_Risk",
+    "High_Creatinine_Risk",
+    "Abnormal_Sodium_Risk",
+    "Low_Hemoglobin_Risk",
+    "High_NTproBNP_Risk",
+    "Low_Ejection_Fraction_Risk",
+    "Clinical_Risk_Score",
+    "Admission_Stay_Interaction",
+    "Cardiac_Function_Risk_Index"
+  ],
+  "categorical_features": [
+    "Gender",
+    "Ethnicity",
+    "Discharge_Disposition"
+  ],
+  "training_rows": 1000,
+  "test_size": 0.2,
+  "class_balance": {
+    "0": 713,
+    "1": 287
+  }
+}

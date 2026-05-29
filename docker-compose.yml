@@ -1,0 +1,8 @@
+services:
+  cardio-readmission-dashboard:
+    build: .
+    container_name: cardio-readmission-dashboard
+    ports:
+      - "8504:8504"
+    environment:
+      - PYTHONPATH=/app

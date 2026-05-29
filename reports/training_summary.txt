@@ -1,0 +1,10 @@
+Dataset rows: 1000
+Target: Readmission_30Days
+Best model: Extra Trees
+
+Model comparison:
+              model  accuracy  precision  recall     f1  roc_auc
+        Extra Trees     0.715     0.5000  0.0526 0.0952   0.5229
+  Gradient Boosting     0.680     0.2941  0.0877 0.1351   0.5068
+      Random Forest     0.715     0.5000  0.0351 0.0656   0.4862
+Logistic Regression     0.505     0.2558  0.3860 0.3077   0.4547
